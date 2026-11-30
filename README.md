@@ -18,7 +18,7 @@ python -m pytest -q                 # 30 tests : règles métier, garde-fous, ab
 python eval.py --mock               # vérifie la plomberie (LLM factice : scores sans valeur)
 streamlit run app.py
 ```
-Le dépôt contient un **corpus de démonstration** (`data/seed/`, 28 recettes écrites pour le test + 14 fiches indicatives). **Pour le rendu, construisez le vrai corpus (étape 2).**
+Le dépôt contient un **corpus de démonstration (test)** (`data/seed/`, 28 recettes écrites pour le test + 14 fiches indicatives). **le vrai corpus est dans `data/corpus/`  .**
 
 ## Conformité à l'énoncé
 | Exigence | Où |
