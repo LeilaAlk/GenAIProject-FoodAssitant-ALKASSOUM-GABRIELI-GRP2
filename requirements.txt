@@ -1,0 +1,13 @@
+# Cœur (obligatoire)
+numpy>=1.26
+requests>=2.31
+python-dotenv>=1.0
+
+# Embeddings denses (recommandé ; sans lui, repli automatique sur un embedder à n-grammes de caractères)
+sentence-transformers>=3.0
+
+# Interface
+streamlit>=1.40
+
+# Tests
+pytest>=8.0
