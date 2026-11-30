@@ -10,7 +10,7 @@ Assistant de cuisine anti-gaspi construit par niveaux, chacun mesuré sur **le m
 | 3 · Extension | recherche **hybride BM25 + dense (RRF)**, mesurée contre le niveau 2 | `retrieval.py` (`mode="hybrid"`) |
 
 Sources du corpus : **Wikibooks Cookbook** (recettes) + **Open Food Facts** (fiches produits) + table de prix créée par nous (`data/ingredients.csv`).
-
+lien de notre vidéo: youtube.com/watch?v=w2boq12Kc-c&feature=youtu.be
 ## Démarrage rapide (30 s, hors-ligne, sans clé)
 ```bash
 pip install -r requirements.txt
